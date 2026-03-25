@@ -1360,7 +1360,47 @@ footer::before {
 .rv-d3 { transition-delay: 0.3s; }
 
 /* ────────────────── RESPONSIVE ────────────────── */
+.mission-grid {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 4rem;
+  align-items: start;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.concert-row-grid {
+  display: grid;
+  grid-template-columns: 120px 1fr auto;
+  gap: 2rem;
+  align-items: center;
+}
+
+.youth-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
 @media (max-width: 900px) {
+  .mission-grid,
+  .about-grid,
+  .youth-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .concert-row-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    text-align: center;
+  }
   .nav-links { display: none; }
   .hamburger { display: flex; }
 
@@ -1570,7 +1610,7 @@ footer::before {
   <!-- MISSION — Sidebar approach -->
   <section style="padding: 6rem 0;">
     <div class="container">
-      <div style="display: grid; grid-template-columns: 1fr 350px; gap: 4rem; align-items: start;">
+      <div class="mission-grid">
         <div>
           <div class="label rv">Our Purpose</div>
           <h2 class="heading rv">Entertain. Enrich.<br><em>Inspire.</em></h2>
@@ -1636,7 +1676,7 @@ footer::before {
 
   <section>
     <div class="container">
-      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start;">
+      <div class="about-grid">
         <div class="prose rv">
           <p>The <strong>Miami Valley Symphony Orchestra</strong> is a community-based, all-volunteer 501(c)(3) nonprofit based in Dayton, Ohio. For over three decades, we have brought together accomplished musicians to provide high-quality performances that entertain, enrich, and inspire.</p>
           <p>What began as a small ensemble of passionate musicians in 1989 has grown into one of the region's most respected community orchestras, performing works spanning centuries — from orchestral masterworks and film scores to Broadway favorites and contemporary compositions.</p>
@@ -1927,7 +1967,7 @@ footer::before {
 
       <div style="display: grid; gap: 1rem;">
         <div class="glass-card rv">
-          <div style="display: grid; grid-template-columns: 120px 1fr auto; gap: 2rem; align-items: center;">
+          <div class="concert-row-grid">
             <div style="text-align: center;">
               <div style="font-size: 0.75rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--aurora-teal); margin-bottom: 0.3rem;">DEC</div>
               <div style="font-size: 2rem; font-weight: 700; color: var(--text-primary);">14</div>
@@ -1943,7 +1983,7 @@ footer::before {
         </div>
 
         <div class="glass-card rv-d1">
-          <div style="display: grid; grid-template-columns: 120px 1fr auto; gap: 2rem; align-items: center;">
+          <div class="concert-row-grid">
             <div style="text-align: center;">
               <div style="font-size: 0.75rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--aurora-violet); margin-bottom: 0.3rem;">OCT</div>
               <div style="font-size: 2rem; font-weight: 700; color: var(--text-primary);">—</div>
@@ -1959,7 +1999,7 @@ footer::before {
         </div>
 
         <div class="glass-card rv-d2">
-          <div style="display: grid; grid-template-columns: 120px 1fr auto; gap: 2rem; align-items: center;">
+          <div class="concert-row-grid">
             <div style="text-align: center;">
               <div style="font-size: 0.75rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--aurora-pink); margin-bottom: 0.3rem;">—</div>
               <div style="font-size: 2rem; font-weight: 700; color: var(--text-primary);">—</div>
@@ -1975,7 +2015,7 @@ footer::before {
         </div>
 
         <div class="glass-card rv-d3">
-          <div style="display: grid; grid-template-columns: 120px 1fr auto; gap: 2rem; align-items: center;">
+          <div class="concert-row-grid">
             <div style="text-align: center;">
               <div style="font-size: 0.75rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--aurora-teal); margin-bottom: 0.3rem;">—</div>
               <div style="font-size: 2rem; font-weight: 700; color: var(--text-primary);">—</div>
@@ -1991,7 +2031,7 @@ footer::before {
         </div>
 
         <div class="glass-card rv-d1">
-          <div style="display: grid; grid-template-columns: 120px 1fr auto; gap: 2rem; align-items: center;">
+          <div class="concert-row-grid">
             <div style="text-align: center;">
               <div style="font-size: 0.75rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--aurora-violet); margin-bottom: 0.3rem;">—</div>
               <div style="font-size: 2rem; font-weight: 700; color: var(--text-primary);">—</div>
@@ -2077,7 +2117,7 @@ footer::before {
 
   <section>
     <div class="container">
-      <div style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 3rem; align-items: center;">
+      <div class="youth-grid">
         <div class="rv">
           <div class="label">Building the Future</div>
           <h2 class="heading">The Future Sounds <em>Brilliant</em></h2>
